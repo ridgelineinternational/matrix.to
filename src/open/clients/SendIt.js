@@ -28,7 +28,7 @@ export class SendIt {
         ];
     }
 
-    get icon() { return "images/client-icons/element.svg"; }
+    get icon() { return "images/client-icons/sendit.png"; }
     get appleAssociatedAppId() {
         return [
             "FCUGZ9JPUA.com.ridgelineintl.sendit",
